@@ -5,11 +5,18 @@
 </picture>
 </p>
 
-**Vinush Ravithra** — | Software Engineering Student at ICET SriLanka.  | Eager to grow and contribute to fast-paced, technology
-
-Hi, I'm Vinush Ravithra, also known as Vincy. I'm a Software Engineering student at ICET with a passion for technology, creativity, and innovation. I enjoy coding, web development, exploring emerging technologies, and turning creative ideas into digital experiences.
-
-I'm a curious learner, problem solver, and passionate PC gamer who loves taking on new challenges. My goal is to become a skilled software engineer and build meaningful solutions that make a difference.
+```javascript
+╭─ About_Me ─────────────────────────────────────────────────────────────────────────────────────────────────────────────────╮
+|                                                                                                                            |
+|  Hi, I'm Vinush Ravithra, also known as Vincy. I'm a Software Engineering student at ICET with a passion for technology,   | 
+|  creativity, and innovation. I enjoy coding, web development, exploring emerging technologies, and turning creative        |
+|  ideas into digital experiences.                                                                                           |
+|                                                                                                                            |
+|  I'm a curious learner, problem solver, and passionate PC gamer who loves taking on new challenges.                        |
+|  My goal is to become a skilled software engineer and build meaningful solutions that make a difference.                   |
+|                                                                                                                            |
+╰────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯
+```
 
 <p><a href="mailto:ravithravinush@gmail.com"><img src="./assets/links/email.svg" alt="ravithravinush@gmail.com" height="28"></a> <a href="https://www.linkedin.com/in/vinu5hr"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a></p>
 
